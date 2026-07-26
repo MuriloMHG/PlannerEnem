@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planejamento ENEM</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="app-eyebrow">24 jul a 8 out 2026</p>
+        <h1>Planejamento ENEM</h1>
+      </div>
+      <div class="app-progress" aria-live="polite">
+        <span id="progressLabel">0/0 marcados</span>
+        <span class="progress-track" aria-hidden="true">
+          <span id="progressBar"></span>
+        </span>
+      </div>
+    </header>
+
+    <nav class="app-tabs" aria-label="Áreas do planejamento">
+      <button type="button" class="tab-button" data-view="cronograma">Cronograma</button>
+      <button type="button" class="tab-button" data-view="rotina">Rotina diária</button>
+    </nav>
+
+    <main id="app" class="viewer" tabindex="-1">
+      <p class="loading">Carregando planejamento...</p>
+    </main>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
